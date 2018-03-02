@@ -1,0 +1,1 @@
+Install the extension from [Chrome Webstore](https://chrome.google.com/webstore/detail/toggle-switch-recent-last/odhjcgnlbagjllfbilicalpigimhdcll?authuser=1).
