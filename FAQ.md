@@ -5,3 +5,7 @@
 3. For `Activate the extension` define your shortcut `Alt+Q` (or alternative) `In Chrome`
 
 ![](https://i.imgur.com/YJd2btW.png)
+
+# My extension stopped working. What can I do?
+
+Trying changing your hotkey first as explained above. If that doesn't help, uninstall and reinstall the extension. 
