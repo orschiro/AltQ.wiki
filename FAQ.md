@@ -1,3 +1,14 @@
+# Temporarily downgrade
+
+If you are experiencing problems with the latest version, please follow below steps:
+
+1. [Download](https://github.com/orschiro/switch-recent-tabs-chrome-extension/releases/tag/v10) version 10
+2. Extract the ZIP archive
+3. Go to chrome:extensions in the URL bar
+4. Switch to developer mode
+5. Load the unpacked extension from the extracted archive
+6. (Optionally) follow below steps
+
 # How do I change the hotkey?
 
 ## Chrome 65
