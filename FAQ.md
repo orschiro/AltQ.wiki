@@ -2,7 +2,7 @@
 
 If you are experiencing problems with the latest version, please follow below steps:
 
-1. [Download](https://github.com/orschiro/switch-recent-tabs-chrome-extension/releases/tag/v10) version 10
+1. [Download](https://github.com/orschiro/switch-recent-tabs-chrome-extension/releases/download/v10/version10.zip) version 10
 2. Extract the ZIP archive
 3. Go to chrome:extensions in the URL bar
 4. Switch to developer mode
