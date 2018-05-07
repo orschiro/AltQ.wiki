@@ -9,6 +9,11 @@ If you are experiencing problems with the latest version, please follow below st
 5. Load the unpacked extension from the extracted archive
 6. (Optionally) follow below steps
 
+# Help us debugging
+
+1. Please go to extension icon > Manage extension > background page
+2. Add a screenshot of the error together with information about your system to [issue #17](https://github.com/orschiro/switch-recent-tabs-chrome-extension/issues/17)
+
 # How do I change the hotkey?
 
 ## Chrome 65
