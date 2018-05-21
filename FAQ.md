@@ -16,7 +16,7 @@ If you are experiencing problems with the latest version, please follow below st
 
 # How do I change the hotkey?
 
-## Chrome 65
+## Chrome 65 and above
 
 1. Type in `chrome://extensions/shortcuts` as the URL.
 2. Scroll down to the bottom until you see the section `Switch most recently used tabs in window`
