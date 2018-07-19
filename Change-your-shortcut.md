@@ -1,1 +1,1 @@
-![Change your shortcut](https://i.imgur.com/giCffwx.png)
+![](https://i.imgur.com/giCffwx.png)
